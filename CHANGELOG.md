@@ -124,6 +124,8 @@ have tagged releases. Current cleanup is tracked in
 
 ### Changed
 
+- `wow-mod`: clarify macro execution, conditionals, targeting, and sequence resets;
+  add dated sources and learning resources without claiming Forever game verification.
 - `roast`: when a human invokes it with a PR, the findings now come as a table,
   one row per issue (file link, issue, fix, severity, confidence, doctrine). It
   then asks which issues to dig into, explains each in detail, and drafts a

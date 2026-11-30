@@ -58,10 +58,14 @@ ForeverOnly.lua [AllowLoadGameType camelot][ExcludeLoadGameType standard, classi
 ## Macros
 
 - Tutorial: [Making a macro](https://warcraft.wiki.gg/wiki/Making_a_macro). Commands: [Macro commands](https://warcraft.wiki.gg/wiki/Macro_commands). Logic: [Macro conditionals](https://warcraft.wiki.gg/wiki/Macro_conditionals).
+- **2026-11-29:** [Wowhead's macro-writing guide](https://www.wowhead.com/guide/macro-writing-creating) is a Retail learning resource, not Forever compatibility evidence.
+- **2026-11-29:** [Classic WoW Forever's macro catalog](https://classicwowforever.com/macros/) is a CC BY 4.0 catalog source, attributed to Classic WoW Forever. The publisher reports no live Forever tests.
 - 255-character limit. 120 account-wide plus 18 per-character macros ([Macro](https://warcraft.wiki.gg/wiki/Macro)).
-- Macros run all lines at once and cannot wait. Most spells trigger the global cooldown, which stops later `/cast` lines.
+- **2026-11-29:** Macros process their lines on activation. A global-cooldown action prevents additional global-cooldown actions; it does not stop every later command. Ordinary chat can run even when casting fails ([Making a macro](https://warcraft.wiki.gg/wiki/Making_a_macro#Multiple_actions_with_one_click), including its chat section).
+- **2026-11-29:** Secure options choose the first matching condition, not the first spell that can successfully cast. Commas mean AND; adjacent brackets provide alternatives; `[]` is unconditional. A matching branch does not fall through because its spell is unavailable ([Secure command options](https://warcraft.wiki.gg/wiki/Secure_command_options)).
+- **2026-11-29:** `@unit` changes the recipient of that command, not the selected target. `help` and `harm` imply existence; `noharm` does not mean friendly ([Macro conditionals](https://warcraft.wiki.gg/wiki/Macro_conditionals)).
 - `#showtooltip` (lowercase) sets the icon and tooltip and accepts conditionals.
-- `/castsequence` advances one entry per press.
+- **2026-11-29:** `/castsequence` advances after successful execution. `reset=N` measures inactivity since the last invocation, not the spell's cooldown ([MACRO castsequence](https://warcraft.wiki.gg/wiki/MACRO_castsequence)).
 - `/run` and `/script` execute Lua.
 - Conditionals such as `[combat]`, `[mod:shift]`, and `[@mouseover,help]` give limited logic, not decision-making.
 
